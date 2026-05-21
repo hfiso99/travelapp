@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "282836182700",
+    "project_id": "application-de-voyage-e7bbc",
+    "firebase_url": "https://application-de-voyage-e7bbc-default-rtdb.firebaseio.com",
+    "storage_bucket": "application-de-voyage-e7bbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282836182700:android:5310408992e4761fa22109",
+        "android_client_info": {
+          "package_name": "com.hafsa.applicationdevoyage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDM8NAwIXR2w8eluafCxODGHgK26-Sj8yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

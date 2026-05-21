@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">VoyageIA</string>
+
+    <!-- Authentication -->
+    <string name="title_login">Connexion</string>
+    <string name="title_register">Inscription</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_demo_mode">Continuer en mode démo (Sans Firebase)</string>
+    <string name="msg_no_account">Pas encore de compte ? S\'inscrire</string>
+    <string name="msg_has_account">Déjà un compte ? Se connecter</string>
+    <string name="error_empty_fields">Veuillez remplir tous les champs</string>
+    <string name="auth_success">Bienvenue !</string>
+    <string name="auth_failed">Échec de l\'authentification</string>
+    <string name="btn_logout">Déconnexion</string>
+
+    <!-- Navigation -->
+    <string name="nav_map">Carte</string>
+    <string name="nav_location">Ma position</string>
+    <string name="nav_add">Ajouter</string>
+    <string name="nav_ai_assistant">Assistant IA</string>
+
+    <!-- Search & Filters -->
+    <string name="search_hint">Où voulez-vous aller ?</string>
+    <string name="cat_all">Tout</string>
+    <string name="cat_city">Ville</string>
+    <string name="cat_beach">Plage</string>
+    <string name="cat_mountain">Montagne</string>
+    <string name="cat_desert">Désert</string>
+
+    <!-- Destination Details -->
+    <string name="label_about">À propos</string>
+    <string name="label_rating">Note : %1$.1f</string>
+    <string name="label_best_season">Meilleure saison : %1$s</string>
+    <string name="label_rating_simple">Note</string>
+    <string name="label_best_season_simple">Meilleure saison</string>
+    <string name="btn_view_map">Voir sur la carte</string>
+    <string name="btn_take_photo">Prendre une photo souvenir</string>
+    <string name="label_souvenir">Mon souvenir</string>
+    <string name="btn_ai_tips">Conseils IA</string>
+    <string name="btn_share_souvenir">Partager mon souvenir</string>
+
+    <!-- Main Screen -->
+    <string name="greeting_default">Bonjour !</string>
+    <string name="greeting_user">Bonjour, %1$s !</string>
+    <string name="main_question">Où allez-vous ensuite ?</string>
+
+    <!-- Add Destination -->
+    <string name="title_add_destination">Ajouter une destination</string>
+    <string name="hint_city_name">Nom de la ville</string>
+    <string name="hint_country">Pays</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_image_url">URL de l\'image</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+    <string name="hint_category">Catégorie (ex: Ville, Plage...)</string>
+    <string name="hint_rating">Note (0.0 - 5.0)</string>
+    <string name="hint_season">Meilleure saison</string>
+    <string name="btn_save_destination">Enregistrer la destination</string>
+
+    <!-- ChatBot -->
+    <string name="title_chatbot">Assistant Voyage IA</string>
+    <string name="chat_hint">Posez votre question...</string>
+    <string name="voice_input_desc">Entrée vocale</string>
+    <string name="voice_prompt">Je vous écoute...</string>
+
+    <!-- Messages -->
+    <string name="msg_empty_db">Base de données vide sur Firebase</string>
+    <string name="msg_error_firebase">Erreur Firebase : %1$s</string>
+    <string name="msg_photo_saved">Photo souvenir enregistrée !</string>
+    <string name="msg_share_title">Mon voyage à %1$s</string>
+    <string name="msg_initial_load">Initialisation des données...</string>
+    <string name="msg_quota_exceeded">Quota Firebase dépassé (Spark). Veuillez patienter ou utiliser le mode Démo.</string>
+</resources>

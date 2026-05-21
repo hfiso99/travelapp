@@ -1,0 +1,64 @@
+{
+  "destinations": {
+    "1": {
+      "id": 1,
+      "name": "Paris",
+      "country": "France",
+      "description": "La Ville Lumière, célèbre pour sa Tour Eiffel, le Louvre et sa gastronomie raffinée.",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "category": "Ville",
+      "rating": 4.8,
+      "bestSeason": "Printemps"
+    },
+    "2": {
+      "id": 2,
+      "name": "Marrakech",
+      "country": "Maroc",
+      "description": "La ville rouge, connue pour ses palais somptueux, ses jardins de la Ménara et sa place Jemaa el-Fna.",
+      "imageUrl": "https://images.unsplash.com/photo-1597212618440-8062a504eba6",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "category": "Ville",
+      "rating": 4.9,
+      "bestSeason": "Automne"
+    },
+    "3": {
+      "id": 3,
+      "name": "Santorin",
+      "country": "Grèce",
+      "description": "Une île cycladique aux maisons blanches surplombant une mer azur incroyable.",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "latitude": 36.3932,
+      "longitude": 25.4615,
+      "category": "Plage",
+      "rating": 4.7,
+      "bestSeason": "Été"
+    },
+    "4": {
+      "id": 4,
+      "name": "Tokyo",
+      "country": "Japon",
+      "description": "Une métropole fascinante où les gratte-ciel futuristes côtoient les temples anciens.",
+      "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf",
+      "latitude": 35.6895,
+      "longitude": 139.6917,
+      "category": "Ville",
+      "rating": 4.9,
+      "bestSeason": "Printemps (Cerisiers)"
+    },
+    "5": {
+      "id": 5,
+      "name": "Zermatt",
+      "country": "Suisse",
+      "description": "Station de ski mythique au pied du Cervin, idéale pour les amoureux de la montagne.",
+      "imageUrl": "https://images.unsplash.com/photo-1527668752968-14dc70a27c95",
+      "latitude": 46.0207,
+      "longitude": 7.7491,
+      "category": "Montagne",
+      "rating": 4.6,
+      "bestSeason": "Hiver"
+    }
+  }
+}

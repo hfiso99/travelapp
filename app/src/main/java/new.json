@@ -1,0 +1,52 @@
+{
+  "destinations": {
+    "1": {
+      "id": 1,
+      "name": "Marrakech",
+      "country": "Maroc",
+      "description": "La ville rouge, ses palais somptueux et l'effervescence magique de la place Jemaa el-Fna.",
+      "imageUrl": "https://images.unsplash.com/photo-1597212618440-8062a4734645?q=80&w=1200",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "category": "Ville",
+      "rating": 4.9,
+      "bestSeason": "Automne & Printemps"
+    },
+    "2": {
+      "id": 2,
+      "name": "Chefchaouen",
+      "country": "Maroc",
+      "description": "La perle bleue nichée dans les montagnes du Rif, un paradis pour les photographes.",
+      "imageUrl": "https://images.unsplash.com/photo-1548013146-72479768bbaa?q=80&w=1200",
+      "latitude": 35.1689,
+      "longitude": -5.2636,
+      "category": "Montagne",
+      "rating": 4.8,
+      "bestSeason": "Mai - Juin"
+    },
+    "10": {
+      "id": 10,
+      "name": "Paris",
+      "country": "France",
+      "description": "La capitale de l'amour, de l'art et de la gastronomie. Admirez la Tour Eiffel et flânez sur la Seine.",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "category": "Ville",
+      "rating": 4.8,
+      "bestSeason": "Mai - Septembre"
+    },
+    "11": {
+      "id": 11,
+      "name": "Santorin",
+      "country": "Grèce",
+      "description": "Ses villages blancs accrochés aux falaises volcaniques et ses couchers de soleil légendaires.",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200",
+      "latitude": 36.3932,
+      "longitude": 25.4615,
+      "category": "Plage",
+      "rating": 4.9,
+      "bestSeason": "Juin - Septembre"
+    }
+  }
+}
